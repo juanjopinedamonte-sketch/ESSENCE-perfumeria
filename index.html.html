@@ -1,0 +1,539 @@
+<!DOCTYPE html>
+<html lang="es">
+<style type="text/css">
+    
+
+
+
+
+    /* Colores de tu paleta:
+    - Blanco roto / Beige claro: #F8F7F2 (fondo principal)
+    - Blanco puro: #FFFFFF (fondos de secciones, texto claro)
+    - Dorado: #DAA520 (acentos, botones, logo)
+    - Azul marino: #1A2E4E (texto principal, elementos de navegación)
+    - Negro: #000000 (texto secundario, sombreado)
+*/
+
+/* General */
+body {
+    font-family: 'Roboto', sans-serif;
+    margin: 0;
+    padding: 0;
+    background-color: #F8F7F2; /* Blanco roto / Beige claro */
+    color: #1A2E4E; /* Azul marino para texto principal */
+    line-height: 1.6;
+}
+
+.container {
+    width: 90%;
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 20px 0;
+}
+
+h1, h2, h3 {
+    font-family: 'Playfair Display', serif;
+    color: #1A2E4E; /* Azul marino */
+    margin-bottom: 20px;
+    text-align: center;
+}
+
+h2 {
+    font-size: 2.5em;
+    margin-top: 40px;
+}
+
+h3 {
+    font-size: 1.8em;
+    margin-top: 30px;
+}
+
+a {
+    color: #DAA520; /* Dorado */
+    text-decoration: none;
+}
+
+a:hover {
+    text-decoration: underline;
+}
+
+/* Header */
+header {
+    background-color: #FFFFFF;
+    padding: 15px 0;
+    border-bottom: 1px solid #eee;
+    box-shadow: 0 2px 5px rgba(0,0,0,0.05);
+}
+
+header .container {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.logo {
+    display: flex;
+    align-items: center;
+}
+
+.logo img {
+    height: 50px; /* Ajusta el tamaño de tu logo */
+    margin-right: 10px;
+}
+
+.logo h1 {
+    margin: 0;
+    font-size: 2em;
+    color: #1A2E4E; /* Azul marino */
+}
+
+nav ul {
+    list-style: none;
+    margin: 0;
+    padding: 0;
+    display: flex;
+}
+
+nav ul li {
+    margin-left: 20px;
+}
+
+nav ul li a {
+    color: #1A2E4E; /* Azul marino */
+    font-weight: bold;
+    font-size: 1.1em;
+    transition: color 0.3s ease;
+}
+
+nav ul li a:hover {
+    color: #DAA520; /* Dorado */
+    text-decoration: none;
+}
+
+/* Hero Section */
+.hero {
+    background: linear-gradient(rgba(0,0,0,0.5), rgba(0,0,0,0.5)), url('hero_background.jpg') no-repeat center center/cover;
+    color: #FFFFFF;
+    text-align: center;
+    padding: 100px 20px;
+    min-height: 400px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.hero-content h2 {
+    font-size: 3.5em;
+    color: #FFFFFF;
+    margin-bottom: 20px;
+}
+
+.hero-content p {
+    font-size: 1.3em;
+    margin-bottom: 40px;
+    max-width: 700px;
+    margin-left: auto;
+    margin-right: auto;
+}
+
+.btn {
+    display: inline-block;
+    background-color: #DAA520; /* Dorado */
+    color: #FFFFFF;
+    padding: 15px 30px;
+    border-radius: 5px;
+    text-transform: uppercase;
+    font-weight: bold;
+    letter-spacing: 1px;
+    transition: background-color 0.3s ease, transform 0.3s ease;
+}
+
+.btn:hover {
+    background-color: #b8860b; /* Dorado más oscuro */
+    transform: translateY(-2px);
+    text-decoration: none;
+}
+
+/* Wholesale Prices & Original Perfumes Sections */
+.wholesale-prices, .original-perfumes {
+    padding: 60px 0;
+    background-color: #FFFFFF; /* Fondo blanco puro para el contenido */
+    margin-bottom: 40px;
+    box-shadow: 0 0 15px rgba(0,0,0,0.05);
+    border-radius: 8px;
+}
+
+.wholesale-prices table, .original-perfumes table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 30px;
+    background-color: #F8F7F2; /* Fondo de tabla blanco roto */
+    border-radius: 8px;
+    overflow: hidden; /* Asegura que los bordes redondeados se vean bien */
+}
+
+.wholesale-prices th, .original-perfumes th,
+.wholesale-prices td, .original-perfumes td {
+    border: 1px solid #ddd;
+    padding: 12px 15px;
+    text-align: left;
+}
+
+.wholesale-prices thead th, .original-perfumes thead th {
+    background-color: #1A2E4E; /* Azul marino */
+    color: #FFFFFF;
+    font-weight: bold;
+    text-transform: uppercase;
+}
+
+.wholesale-prices tbody tr:nth-child(even), .original-perfumes tbody tr:nth-child(even) {
+    background-color: #f9f9f9;
+}
+
+.wholesale-prices tbody tr:hover, .original-perfumes tbody tr:hover {
+    background-color: #ececec;
+}
+
+.wholesale-prices td a, .original-perfumes td a {
+    color: #1A2E4E; /* Azul marino para enlaces en tabla */
+    font-weight: bold;
+}
+
+.wholesale-prices td a:hover, .original-perfumes td a:hover {
+    color: #DAA520; /* Dorado al pasar el ratón */
+}
+
+
+/* Contact Section */
+.contact {
+    padding: 60px 0;
+    background-color: #FFFFFF;
+    margin-bottom: 40px;
+    box-shadow: 0 0 15px rgba(0,0,0,0.05);
+    border-radius: 8px;
+    text-align: center;
+}
+
+.contact h2 {
+    margin-bottom: 30px;
+}
+
+.contact p {
+    font-size: 1.1em;
+    margin-bottom: 30px;
+}
+
+.contact form {
+    max-width: 600px;
+    margin: 0 auto;
+    text-align: left;
+}
+
+.form-group {
+    margin-bottom: 20px;
+}
+
+.form-group label {
+    display: block;
+    margin-bottom: 8px;
+    font-weight: bold;
+    color: #1A2E4E; /* Azul marino */
+}
+
+.form-group input[type="text"],
+.form-group input[type="email"],
+.form-group input[type="tel"],
+.form-group textarea {
+    width: calc(100% - 24px); /*
+</style>
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ESSENCE - Perfumes de Lujo al por Mayor</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;700&family=Roboto:wght@300;400;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <header>
+        
+                <h1>ESSENCE</h1>
+            </div>
+            <nav>
+                <ul>
+                    <li><a href="#inicio">Inicio</a></li>
+                    <li><a href="#mayorista">Precios al por Mayor</a></li>
+                    <li><a href="#originales">Perfumes de Autor</a></li>
+                    <li><a href="#contacto">Contacto</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <main>
+        <section id="inicio" class="hero">
+            <div class="container">
+                <div class="hero-content">
+                    <h2>ESSENCE: Donde Cada Gota Es Una Historia.</h2>
+                    <p>Descubre el arte de la perfumería fina. Fragancias exclusivas y de alta calidad para tu negocio.</p>
+                    <a href="#mayorista" class="btn">Ver Precios al por Mayor</a>
+                </div>
+            </div>
+        </section>
+
+        <section id="mayorista" class="wholesale-prices">
+            <div class="container">
+                <h2>LISTADO DE PRECIOS POR MAYOR</h2>
+
+                <h3>Aerosoles y Splash</h3>
+                <table>
+                    <thead>
+                        <tr>
+                            <th>Producto</th>
+                            <th>Precio (COP)</th>
+                            <th>Ver Imágenes</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr><td>Aerosoles Réplica 1.1</td><td>$15.000</td><td><a href="https://photos.app.goo.gl/hwJACeVzGH6pZ4156" target="_blank">Ver</a></td></tr>
+                        <tr><td>Aerosoles Originales Lattafa</td><td>$30.000</td><td><a href="https://photos.app.goo.gl/BEsgeeJqj7Dv8ZFq9" target="_blank">Ver</a></td></tr>
+                        <tr><td>Aerosoles Originales ARMAF</td><td>$35.000</td><td><a href="https://photos.app.goo.gl/BEsgeeJqj7Dv8ZFq9" target="_blank">Ver</a></td></tr>
+                        <tr><td>Splash tapa dorada</td><td>$10.000</td><td><a href="https://photos.app.goo.gl/e9hjW6QrXmXjNgHk7" target="_blank">Ver</a></td></tr>
+                        <tr><td>Splash tradicional V.S</td><td>$9.000</td><td><a href="https://photos.app.goo.gl/K8fVt1uNiWgUQKqL8" target="_blank">Ver</a></td></tr>
+                        <tr><td>Splash acrílico</td><td>$10.000</td><td><a href="https://photos.app.goo.gl/Mgitmu6JNLDN3zTE8" target="_blank">Ver</a></td></tr>
+                        <tr><td>Splash económico</td><td>$4.500</td><td><a href="https://photos.app.goo.gl/B4vdmVQrrhthgycC6" target="_blank">Ver</a></td></tr>
+                        <tr><td>Splash Pink</td><td>$9.000</td><td><a href="https://photos.app.goo.gl/q9wfKHiPMvKefyY48" target="_blank">Ver</a></td></tr>
+                        <tr><td>Crema Mantequilla V.S Escarcha</td><td>$10.000</td><td><a href="https://photos.app.goo.gl/6JnuuZB5cdReB95T7" target="_blank">Ver</a></td></tr>
+                    </tbody>
+                </table>
+
+                <h3>Línea Infantil</h3>
+                <table>
+                    <thead>
+                        <tr>
+                            <th>Producto</th>
+                            <th>Precio (COP)</th>
+                            <th>Ver Imágenes</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr><td>Splash niñ@ 250ml</td><td>$9.000</td><td><a href="https://photos.app.goo.gl/W8TPfbJ3aUp1fzzy5" target="_blank">Ver</a></td></tr>
+                        <tr><td>Tubo niño 4oz</td><td>$7.000</td><td><a href="https://photos.app.goo.gl/ZGbsqLpGiyFnecHM7" target="_blank">Ver</a></td></tr>
+                        <tr><td>Cajita niñ@ 75ml</td><td>$4.000</td><td><a href="https://photos.app.goo.gl/vaynF4MQqUfDKKF37" target="_blank">Ver</a></td></tr>
+                        <tr><td>Estuche niña crema y splash</td><td>$8.000</td><td><a href="https://photos.app.goo.gl/S6Mzg6PMoYNYRARe8" target="_blank">Ver</a></td></tr>
+                        <tr><td>Estuche niñ@ muñeco</td><td>$18.000</td><td><a href="https://photos.app.goo.gl/pwhMa1wRaPiGN2HC7" target="_blank">Ver</a></td></tr>
+                    </tbody>
+                </table>
+
+                <h3>Dúos y Estuches</h3>
+                <table>
+                    <thead>
+                        <tr>
+                            <th>Producto</th>
+                            <th>Precio (COP)</th>
+                            <th>Ver Imágenes</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr><td>Dúo Splash y crema tapa dorada</td><td>$21.000</td><td><a href="https://photos.app.goo.gl/8aLhd76yLcb3jrQU9" target="_blank">Ver</a></td></tr>
+                        <tr><td>Bolsa Victoria’s Secret</td><td>$2.000</td><td><a href="https://photos.app.goo.gl/XL5DDT2cDHKNWk459" target="_blank">Ver</a></td></tr>
+                        <tr><td>Caja Victoria’s Secret</td><td>$3.000</td><td><a href="https://photos.app.goo.gl/XL5DDT2cDHKNWk459" target="_blank">Ver</a></td></tr>
+                        <tr><td>Estuche Splash y crema tipo perfume</td><td>$22.000</td><td><a href="https://photos.app.goo.gl/S6Mzg6PMoYNYRARe8" target="_blank">Ver</a></td></tr>
+                        <tr><td>Dúo económico bolsa 125ml</td><td>$4.500</td><td><a href="https://photos.app.goo.gl/XL5DDT2cDHKNWk459" target="_blank">Ver</a></td></tr>
+                        <tr><td>Dúo económico bolsa 250ml</td><td>$9.000</td><td><a href="https://photos.app.goo.gl/XL5DDT2cDHKNWk459" target="_blank">Ver</a></td></tr>
+                        <tr><td>Dúo caja 125ml</td><td>$8.000</td><td><a href="https://photos.app.goo.gl/XL5DDT2cDHKNWk459" target="_blank">Ver</a></td></tr>
+                        <tr><td>Dúo caja 250ml</td><td>$12.000</td><td><a href="https://photos.app.goo.gl/XL5DDT2cDHKNWk459" target="_blank">Ver</a></td></tr>
+                        <tr><td>Estuche 1.1 VALENTINO x3- 50ml</td><td>$80.000</td><td><a href="https://photos.app.goo.gl/2thgWDPvYwBkaSDLA" target="_blank">Ver</a></td></tr>
+                        <tr><td>Estuche 1,1 FAME x3- 30ml</td><td>$85.000</td><td><a href="https://photos.app.goo.gl/2thgWDPvYwBkaSDLA" target="_blank">Ver</a></td></tr>
+                        <tr><td>Estuche Moschino x3- 30ml</td><td>$70.000</td><td><a href="https://photos.app.goo.gl/2thgWDPvYwBkaSDLA" target="_blank">Ver</a></td></tr>
+                        <tr><td>Estuche 1.1 completo caballero Mont Blanc</td><td>$55.000</td><td><a href="https://photos.app.goo.gl/2thgWDPvYwBkaSDLA" target="_blank">Ver</a></td></tr>
+                        <tr><td>Estuche 1.1 completo caballero Ralph Lauren Polo</td><td>$55.000</td><td><a href="https://photos.app.goo.gl/2thgWDPvYwBkaSDLA" target="_blank">Ver</a></td></tr>
+                    </tbody>
+                </table>
+
+                <h3>Diésel Cápsula y Réplicas</h3>
+                <table>
+                    <thead>
+                        <tr>
+                            <th>Producto</th>
+                            <th>Precio (COP)</th>
+                            <th>Ver Imágenes</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr><td>Diésel cápsula</td><td>$25.000</td><td><a href="https://photos.app.goo.gl/14px4HrjVPNzvvvh8" target="_blank">Ver</a></td></tr>
+                        <tr><td>Diésel cápsula fragancias premium</td><td>$28.000</td><td><a href="https://photos.app.goo.gl/14px4HrjVPNzvvvh8" target="_blank">Ver</a></td></tr>
+                        <tr><td>Diésel plus plus blanca dama y hombre</td><td>$25.000</td><td><a href="https://photos.app.goo.gl/14px4HrjVPNzvvvh8" target="_blank">Ver</a></td></tr>
+                        <tr><td>Diésel plus plus dorada y negra hombre y dama</td><td>$28.000</td><td><a href="https://photos.app.goo.gl/14px4HrjVPNzvvvh8" target="_blank">Ver</a></td></tr>
+                        <tr><td>Réplicas AAA</td><td>$20.000</td><td><a href="https://photos.app.goo.gl/Yp1ai3MqHuTu2udX8" target="_blank">Ver</a></td></tr>
+                        <tr><td>Réplicas Prestige</td><td>$23.000</td><td><a href="https://photos.app.goo.gl/VStwxASvshcDECdA8" target="_blank">Ver</a></td></tr>
+                    </tbody>
+                </table>
+
+                <h3>Estuches Emprendedor</h3>
+                <table>
+                    <thead>
+                        <tr>
+                            <th>Producto</th>
+                            <th>Precio (COP)</th>
+                            <th>Ver Imágenes</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr><td>Estuche Emprendedor 24 Fragancias</td><td>$80.000</td><td><a href="https://photos.app.goo.gl/hzwVDpbpb5KFNVXZ9" target="_blank">Ver</a></td></tr>
+                        <tr><td>Estuche Emprendedor 40 Fragancias</td><td>$125.000</td><td><a href="https://photos.app.goo.gl/hzwVDpbpb5KFNVXZ9" target="_blank">Ver</a></td></tr>
+                        <tr><td>Estuche Emprendedor 60 Fragancias</td><td>$180.000</td><td><a href="https://photos.app.goo.gl/hzwVDpbpb5KFNVXZ9" target="_blank">Ver</a></td></tr>
+                        <tr><td>Estuche Emprendedor 20 Fragancias 1oz</td><td>$190.000</td><td><a href="https://photos.app.goo.gl/hzwVDpbpb5KFNVXZ9" target="_blank">Ver</a></td></tr>
+                    </tbody>
+                </table>
+            </div>
+        </section>
+
+        <section id="originales" class="original-perfumes">
+            <div class="container">
+                <h2>Perfumes de Autor y Originales Lattafa</h2>
+                <p>Descubre nuestra exclusiva selección de fragancias de diseñador y colecciones de alta perfumería.</p>
+
+                <h3>Lattafa Collection</h3>
+                <table>
+                    <thead>
+                        <tr>
+                            <th>Producto</th>
+                            <th>Precio (COP)</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr><td>YARA Lattafa</td><td>$55.000</td></tr>
+                        <tr><td>YARA Tous Lattafa</td><td>$65.000</td></tr>
+                        <tr><td>YARA Moi Lattafa</td><td>$65.000</td></tr>
+                        <tr><td>YARA Candy Lattafa</td><td>$65.000</td></tr>
+                        <tr><td>ASAD Lattafa</td><td>$55.000</td></tr>
+                        <tr><td>ASAD Zanzibar Lattafa</td><td>$65.000</td></tr>
+                        <tr><td>ASAD Bourbon Lattafa</td><td>$65.000</td></tr>
+                        <tr><td>HAYA Lattafa baúl</td><td>$90.000</td></tr>
+                        <tr><td>ÁZRAQ EMAAN Lattafa caja</td><td>$70.000</td></tr>
+                        <tr><td>MAYAR Lattafa lata</td><td>$85.000</td></tr>
+                        <tr><td>MAYAR Lattafa caja</td><td>$60.000</td></tr>
+                        <tr><td>MAYAR Natural Intense lata</td><td>$85.000</td></tr>
+                        <tr><td>Lattafa Oud for Glory - Amethyst - Sublime económica</td><td>$35.000</td></tr>
+                        <tr><td>Lattafa Oud for Glory - Amethyst envase tipo original caja</td><td>$50.000</td></tr>
+                        <tr><td>Lattafa Oud for Glory - Amethyst - Sublime - Honor & Glory - Noble Blush tipo original baúl</td><td>$70.000</td></tr>
+                        <tr><td>KHAMRAH económica</td><td>$40.000</td></tr>
+                        <tr><td>KHAMRAH tipo original</td><td>$80.000</td></tr>
+                        <tr><td>KHAMRAH QAHWA tipo original</td><td>$80.000</td></tr>
+                        <tr><td>EMEER Lattafa</td><td>$85.000</td></tr>
+                        <tr><td>SHAHEEN GOLD Lattafa caja</td><td>$70.000</td></tr>
+                        <tr><td>SHAHEEN SILVER Lattafa Cofre</td><td>$85.000</td></tr>
+                        <tr><td>FAKHAR blanca Lattafa</td><td>$75.000</td></tr>
+                        <tr><td>AJWAD Lattafa</td><td>$75.000</td></tr>
+                        <tr><td>MUSAMAM Lattafa Men</td><td>$85.000</td></tr>
+                        <tr><td>MUSAMAM White Intense dama</td><td>$85.000</td></tr>
+                    </tbody>
+                </table>
+
+                <h3>Niche y Diseñador (Ejemplos)</h3>
+                <p>Aquí listaremos algunas de las marcas y fragancias de alta gama que manejamos. Debido a la gran cantidad de datos, se presentará una selección representativa.</p>
+                
+                <table>
+                    <thead>
+                        <tr>
+                            <th>Marca/Producto</th>
+                            <th>Precio (COP)</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr><td>BIANCOLATE GIARDINI DI TOSCANA</td><td>$60.000</td></tr>
+                        <tr><td>NOW WOMEN RAVE</td><td>$70.000</td></tr>
+                        <tr><td>Al Haramain Amber Oud AQUA DUBAI caja</td><td>$55.000</td></tr>
+                        <tr><td>Al Haramain Amber Oud Rouge caja normal</td><td>$45.000</td></tr>
+                        <tr><td>Al Haramain Amber Oud Gold caja normal</td><td>$45.000</td></tr>
+                        <tr><td>Cuir de Orientica Cofre</td><td>$85.000</td></tr>
+                        <tr><td>Orientica Royal Amber caja normal</td><td>$35.000</td></tr>
+                        <tr><td>BHARARA NICHE FEMME caja normal</td><td>$35.000</td></tr>
+                        <tr><td>BHARARA KING caja normal</td><td>$35.000</td></tr>
+                        <tr><td>ALEXANDRIA II XERJOFF</td><td>$75.000</td></tr>
+                        <tr><td>RENAISSANCE XERJOFF</td><td>$75.000</td></tr>
+                        <tr><td>INTERLUDE AMOUGE</td><td>$35.000</td></tr>
+                        <tr><td>ILMIN KAKUNO cofre</td><td>$65.000</td></tr>
+                        <tr><td>Móntale Starry nights</td><td>$35.000</td></tr>
+                        <tr><td>Móntale Arabians Tonka</td><td>$40.000</td></tr>
+                        <tr><td>9 pm AFNAN men tipo original</td><td>$60.000</td></tr>
+                        <tr><td>Odyssey Mandarín Sky Men ARMAF</td><td>$60.000</td></tr>
+                        <tr><td>Club de Nuit Intense man ARMAF</td><td>$65.000</td></tr>
+                        <tr><td>Bacarat Rouge 540 roja</td><td>$40.000</td></tr>
+                        <tr><td>Santal 33</td><td>$40.000</td></tr>
+                        <tr><td>Coco Mademoiselle</td><td>$30.000</td></tr>
+                        <tr><td>La Vie est belle</td><td>$35.000</td></tr>
+                        <tr><td>SAUVAGE Men Dior</td><td>$30.000</td></tr>
+                        <tr><td>PRADA Paradoxe dama</td><td>$40.000</td></tr>
+                        <tr><td>Delina Exclusif Parfums de Marly</td><td>$35.000</td></tr>
+                        <tr><td>Bvlgari Omnia Amethyste Nueva Presentación</td><td>$40.000</td></tr>
+                        <tr><td>Dolce & Gabbana Pour HOMME</td><td>$35.000</td></tr>
+                        <tr><td>Versace BRIGTH CRYSTAL</td><td>$35.000</td></tr>
+                        <tr><td>Diésel Only The Brave Tattoo</td><td>$35.000</td></tr>
+                        <tr><td>Bombshell Victoria’s Secret</td><td>$35.000</td></tr>
+                        <tr><td>Valentino DONNA Born in Roma dama</td><td>$45.000</td></tr>
+                        <tr><td>Moschino Funny</td><td>$30.000</td></tr>
+                        <tr><td>Candy Ariana Grande rosada</td><td>$35.000</td></tr>
+                        <tr><td>HALLOWEEN dama</td><td>$40.000</td></tr>
+                        <tr><td>Creed Silver Mountain Water</td><td>$35.000</td></tr>
+                        <tr><td>ACQUA DI GIÕ</td><td>$30.000</td></tr>
+                        <tr><td>CK One</td><td>$35.000</td></tr>
+                        <tr><td>Mont Blanc Legend</td><td>$30.000</td></tr>
+                        <tr><td>Burberry tradicional</td><td>$35.000</td></tr>
+                        <tr><td>Jean Paul Gualtier “LE MALE” caja</td><td>$35.000</td></tr>
+                        <tr><td>Scandal dama</td><td>$35.000</td></tr>
+                        <tr><td>Paris Hilton tradicional men</td><td>$30.000</td></tr>
+                        <tr><td>Invictus tradicional</td><td>$30.000</td></tr>
+                        <tr><td>Olympèa</td><td>$30.000</td></tr>
+                        <tr><td>PHANTOM tradicional 100ml</td><td>$35.000</td></tr>
+                        <tr><td>One millón tradicional</td><td>$35.000</td></tr>
+                        <tr><td>Lady millón</td><td>$35.000</td></tr>
+                        <tr><td>Lacoste Noir</td><td>$30.000</td></tr>
+                        <tr><td>Good girl</td><td>$35.000</td></tr>
+                        <tr><td>212 men NYC</td><td>$35.000</td></tr>
+                    </tbody>
+                </table>
+                <p>Para conocer el listado completo de fragancias de diseñador y niche, por favor <a href="#contacto">contáctanos</a>.</p>
+            </div>
+        </section>
+
+        <section id="contacto" class="contact">
+            <div class="container">
+                <h2>Contáctanos</h2>
+                <p>¿Interesado en llevar la exclusividad de ESSENCE a tus clientes? Ponte en contacto con nosotros para cualquier consulta, pedido o para obtener información detallada sobre nuestro catálogo completo y condiciones para mayoristas.</p>
+                <form action="#" method="POST">
+                    <div class="form-group">
+                        <label for="name">Nombre:</label>
+                        <input type="text" id="name" name="name" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="email">Correo Electrónico:</label>
+                        <input type="email" id="email" name="email" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="phone">Teléfono (opcional):</label>
+                        <input type="tel" id="phone" name="phone">
+                    </div>
+                    <div class="form-group">
+                        <label for="message">Mensaje:</label>
+                        <textarea id="message" name="message" rows="5" required></textarea>
+                    </div>
+                    <button type="submit" class="btn">Enviar Mensaje</button>
+                </form>
+                <div class="contact-info">
+                    <p>También puedes contactarnos directamente:</p>
+                    <p>Email: <a href="juanjopiedamontealegre@gmail.com">juanjopiedamontealegre@gmail.com</a></p>
+                    <p>Teléfono: +57 3145853187</p>
+                    <p>WhatsApp: <a href="https://wa.me/3145853187" target="_blank">Enviar Mensaje de WhatsApp</a></p>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <div class="container">
+            <p>&copy; 2025 ESSENCE. Todos los derechos reservados.</p>
+        </div>
+    </footer>
+</body>
+</html>
